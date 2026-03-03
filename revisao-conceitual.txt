@@ -1,0 +1,40 @@
+    O que é uma variável?
+
+    R: É uma informação que guarda um valor ou texto
+
+
+    Diferença entre let, var e const?
+
+    R: Let é para declarar a variável, e const é para declarar constantes (valores fixos).
+    Já o var é a mesma coisa do let, só que antigo. 
+
+
+    O que é uma função?
+
+    R: É um pedaço de código que pode ser 'sumonada' com uma simples chamada.
+
+
+    O que é um array?
+
+    R: É como uma variável que consegue guardar mais de um valor ao mesmo tempo.
+
+
+    O que é um objeto?
+
+    R: É tipo uma array só que guarda variáveis ao invés de somente valores/textos.
+
+
+    O que é uma condição (if/else)?
+
+    R: É uma forma de traçar caminhos distintos em um código, o classico 'Se' e 'Senão'.
+
+
+    O que é um laço de repetição?
+
+    R: É uma forma de executar um código repetidamente até concluir uma condição (ou não, se for intrincecamente necessário a execução repetida).
+
+
+    O que é JSON?
+
+    R: É uma espécie de arquivo que guarda informações. Serve como uma 'linguagem' para o sistema.
+
